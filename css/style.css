@@ -1,0 +1,173 @@
+:root{
+    --white-F: #FFF4E7;
+    --white: #FFFFFF;
+    --blue: #07484A;
+    --blue-E: #E0EFF6;
+    --cole: #EEEBFF;
+    --gray: #CAF3E5;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul,li{
+    list-style: none;
+    
+}
+a{
+    text-decoration: none;
+}
+body{
+    background: var(--white);
+}
+.container{
+    max-width: 1620px;
+    margin: 0 auto;
+}
+nav{
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 26px 150px;
+}
+.main_menue{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+.main_menue.logo a img{
+    max-width: 144px;
+    max-height: 38px;
+    overflow: hidden;
+}
+.menus ul{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 20px;
+}
+
+.menus ul li a{
+    color: var(--blue);
+
+}
+.menus ul li.active a{
+   font-weight: 700;
+   border-bottom: 3px solid var(--blue);
+
+}
+.main_menue .buttons{
+   display: flex;
+   align-items: center;
+   justify-content: end;
+   gap: 20px;
+
+}
+.main_menue .buttons button{
+    background: transparent;
+    cursor: pointer;
+    color: var(--blue);
+    border: none;
+}
+#banner{
+   padding: 100px 0;
+   background: var(--blue-E);
+}
+.section_header{
+    text-align: center;
+    color: var(--blue);
+    padding-bottom: 104px;
+    font-size: 30px;
+    font-weight: 400;
+
+}
+.banner_contant{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 232px;
+}
+.banner_contant .item{
+    max-width: 288px;
+    max-height: 306px;
+}
+
+.banner_contant .item .peyment{
+    display: flex;
+    justify-content: center;
+    
+}
+.banner_contant .item .peyment img{
+    background: var(--cole);
+    border-radius: 10px;
+}
+.banner_contant .item .box{
+    display: flex;
+    justify-content: center;
+    
+}
+.banner_contant .item .box img{
+    background: var(--white-F);
+    border-radius: 10px;
+    
+}
+.banner_contant .item .hphone{
+    display: flex;
+    justify-content: center;
+    
+}
+.banner_contant .item .hphone img{
+    background: var(--gray);
+    border-radius: 10px;
+}
+
+.banner_contant .item .text h3{
+    font-size: 36px;
+    font-weight: 700px;
+    color: var(--blue);
+    padding: 32px 0;
+    text-align: center;
+}
+.banner_contant .item .text p{
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--blue);
+    text-align: center;
+}
+.footer_contant{
+    padding-top: 100px;
+    padding-bottom: 69px;
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}
+.footer_contant .item img {
+    margin-bottom: 21px;
+}
+
+.footer_contant .item{
+    min-height: 238px;
+
+}
+.footer_contant .item ul {
+    display: flex;
+    gap: 20px;
+}
+.footer_contant .item h5{
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--blue);
+    padding-bottom: 21px;
+}
+.footer_contant .item li{
+    padding-bottom: 12px;
+    color: var(--blue);
+    cursor: pointer;
+}
+.footer_text p {
+     font-size: 18px;
+     font-weight: 400;
+     color: var(--blue);
+     padding-bottom: 20px;
+}
